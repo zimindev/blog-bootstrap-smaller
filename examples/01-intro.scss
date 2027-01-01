@@ -1,0 +1,24 @@
+// always needed
+@import "bootstrap/scss/functions";
+@import "bootstrap/scss/variables";
+@import "bootstrap/scss/variables-dark";
+@import "bootstrap/scss/maps";
+@import "bootstrap/scss/mixins";
+@import "bootstrap/scss/root";
+@import "bootstrap/scss/reboot";
+
+// what our page uses
+@import "bootstrap/scss/type";
+@import "bootstrap/scss/containers";
+@import "bootstrap/scss/grid";
+@import "bootstrap/scss/buttons";
+@import "bootstrap/scss/card";
+
+// we have no such blocks, so we do not connect them:
+// @import "bootstrap/scss/carousel";
+// @import "bootstrap/scss/accordion";
+// @import "bootstrap/scss/modal";
+
+// small classes like mt-3 and d-flex: the heaviest part
+@import "bootstrap/scss/utilities";
+@import "bootstrap/scss/utilities/api";
